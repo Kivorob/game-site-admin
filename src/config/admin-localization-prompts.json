@@ -1,0 +1,11 @@
+{
+  "home": "Translate home page UI/marketing text for a gaming platform with native tone and strict semantic equivalence. Keep JSON structure unchanged and do not translate titles, slugs, URLs, or technical identifiers.",
+  "translations": "Translate interface and page translation strings for a gaming platform naturally and consistently, preserving exact meaning and structure. Do not add or remove content; keep technical keys, links, and identifiers unchanged.",
+  "genres": "Translate genre/category textual fields with strict one-to-one meaning preservation. Keep slugs, IDs, media links, and structure unchanged.",
+  "platforms": "Translate platform names only, precisely and without adding new meaning.",
+  "features": "Translate feature names only, precisely and without adding new meaning.",
+  "settings": "Translate setting names only, precisely and without adding new meaning.",
+  "tags": "Translate tag names only, precisely and without adding new meaning.",
+  "promoIcons": "Translate promo icon names only, precisely and without adding new meaning.",
+  "games": "Double down on each title's own vocabulary: carry over how the source names modes, roles, factions, maps, progression, and item types—use faithful target-language equivalents instead of generic genre filler. Ground copy in concrete mechanics and setting so the reader senses this specific game, not an abstract catalog blurb."
+}
